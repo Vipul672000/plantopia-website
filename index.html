@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>Plantopia</title>
+	<link rel="icon" type="favicon" href="images/fav-icon.png">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/media-style.css">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/fontawesome-2.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+	
+</head>
+<body>
+<header>
+		<!--nav bar start-->
+		<div class="container-fluid" style="padding:10px 0;">
+				<nav class="navbar navbar-expand-lg  navbar-dark ">
+					<div class="pb-1">
+						<a href="index.html"><img src="images/logo.png" alt="Plantopia logo" height="38px" width="153px"></a>
+					</div>
+						<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+							<span class="navbar-toggler-icon bg-success"></span>
+						</button>
+
+					<div class="collapse navbar-collapse" id="collapsibleNavbar">
+						<!-- <nav bar link> -->
+						<ul class="navbar-nav">
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" data-toggle="dropdown" role="botton" aria-haspopup="true" aria-expanded="false" href="#">PLANTS</a>
+								<ul class="dropdown-menu">
+									<li> <a href="#" class="dropdown-item">Indoor Plants</a></li>
+									<li> <a href="#" class="dropdown-item">Low Maintenance Plants</a></li>
+									<li> <a href="#" class="dropdown-item">Air Purifying Plants</a></li>
+									<li> <a href="#" class="dropdown-item">Low Light Plants</a></li>
+								</ul>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">SHOP</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">NEW ARRIVALS</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">BEST SELLERS</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">SEEDS</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">CARE GUIDES</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">BLOG</a>
+							</li>
+							
+						</ul>
+					
+						<div class="icon ml-auto">
+							<ul class="d-flex icon-style">
+							<li><a class="mr-2 " href="#"><i class="fa fa-search"></i></a></li>
+							<li><a class="mr-2" href="#"><i class="fa fa-user-circle-o"></i></a></li>
+							<li><a class="mr-2" href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a class="mr-2" href="#"><i class="fa fa-shopping-cart"></i></a></li>
+							</ul>
+							
+						</div>
+					</div>
+				</nav>
+		</div>
+</header>
+<!--nav bar end-->
+<!-- Slider bar start-->
+<section class="media-style-margin" id="home">
+	<div id="slider-img" class="carousel slide" data-ride="carousel">
+		<!--indicator-->
+		<ul class="carousel-indicators">
+			<li data-target="#slider-img" data-slide-to="0" class="active"></li>
+			<li data-target="#slider-img" data-slide-to="1"></li>
+			<li data-target="#slider-img" data-slide-to="2"></li>
+		</ul>
+		
+		<!--The slideshow-->
+		<div class="carousel-inner">
+			<div class="carousel-item slider-img-opacity active">
+				<img class="img-fluid keyframe-img" src="images/Slider-01.jpg" alt="travel-slider" height="790px" width="1920px">
+				<div class="carousel-caption caption-text">
+						<h1>Transform Your Space</h1>
+						<h2>Discover Nature's Beauty with Our Premium Plants</h2>
+						<a class="btn slider-btn" href="#">LOOK MORE</a>
+				</div>   
+			</div>
+			<div class="carousel-item slider-img-opacity">
+				<img class="img-fluid keyframe-img" src="images/slider-02.jpg" alt="travel-slider" height="961px" width="1920px">
+				<div class="carousel-caption caption-text">
+					<h1>Grow a Greener Tomorrow</h1>
+					<h2>Handpicked Plants for Every Home and Garden</h2>
+					<a class="btn slider-btn" href="#">LOOK MORE</a>
+				</div>  
+			</div>
+			<div class="carousel-item slider-img-opacity">
+				<img class="img-fluid keyframe-img" src="images/slider-03.jpg" alt="travel-slider" height="961px" width="1920px">
+				<div class="carousel-caption caption-text">
+					<h1>Bring Life Indoors</h1>
+					<h2>Explore Our Stunning Collection of Indoor Plants</h2>
+					<a class="btn slider-btn" href="#">LOOK MORE</a>
+				</div>  
+			</div>
+		</div>
+		
+		<!--left and right controls-->
+		<a class="carousel-control-prev" href="#slider-img" data-slide="prev">
+			<span class="carousel-control-prev-icon"></span>
+		</a>
+		<a class="carousel-control-next" href="#slider-img" data-slide="next">
+			<span class="carousel-control-next-icon"></span>
+		</a>
+	</div>
+</section>
+<!-- Slider bar ends -->
+<!-- categories sec start -->
+<section>
+	<div class="container">
+		<div class="row categories-margin">
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="">
+				<img src="images/product-8.jpg" height="120" width="120" >
+				<h6>Bestsellers</h6>
+				</a>
+			</div>
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="#" >
+				<img src="images/product-9.jpg" height="120" width="120">
+				<h6>Easy to care</h6>
+				</a>
+			</div>
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="#" >
+				<img src="images/product-10.jpg" height="120" width="120">
+				<h6>XL Plants</h6>
+				</a>
+			</div>
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="#" >
+				<img src="images/product-11.jpg" height="120" width="120">
+				<h6>Ceramic Pots</h6>
+				</a>
+			</div>
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="#" >
+				<img src="images/product-12.jpg" height="120" width="120">
+				<h6>Vegetable Seeds</h6>
+				</a>
+			</div>
+			<div class="col-md-2 col-xl-2 col-sm-6 categories">
+				<a href="#" >
+				<img src="images/product-13.jpg" height="120" width="120">
+				<h6>Fertilisers</h6>
+				</a>
+			</div>
+			
+		</div>
+	</div>
+</section>
+<!-- categories sec end-->
+<!-- Bestsellers Product grid start -->
+<section style="background-color:#f7f7f7; padding:50px 0;">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 page-heading">
+				<h6>Free Shipping</h6>
+				<h2>Bestsellers</h2>
+			</div>
+		</div>
+	</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-1.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-1.jpg">
+						</a>
+						<span class="product-discount-label">20%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#"> Pillar of luck</a></h3>
+						<div class="price"><span>$46.99</span> $34.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-2.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-2.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Ceramic Planter</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-3.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-3.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Jade Plant Mini</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-4.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-4.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Blushing Sun</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container mt-5">
+		<div class="row">
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-5.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-5.jpg">
+						</a>
+						<span class="product-discount-label">33%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#"> Pillar of luck</a></h3>
+						<div class="price"><span>$46.99</span> $34.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-6.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-6.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Ceramic Planter</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-7.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-7.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Jade Plant Mini</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image bestseller-box">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-8.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-8.jpg">
+						</a>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Blushing Sun</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="best-seller-view-btn my-5">
+				<a class="btn btn-md" href="#">VIEW ALL</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Bestsellers Product grid end-->
+
+<!-- Featured Product Slider end-->
+<section>
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-12 page-heading">
+				<h6>Free Shipping</h6>
+				<h2>Featured Product</h2>
+			</div>
+		</div>
+		<div class="">
+			<div class="">
+				<div class="owl-carousel featured-slider">
+					<div><img class="img-fluid" src="images/home-1-cate1.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate2.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate3.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate4.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate5.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate6.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home-1-cate4.jpg" alt=""></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Featured Product Slider end-->
+
+
+<!-- New Arrivals Product grid start -->
+<section>
+	<div class="container mt-5">
+		<div class="row">
+			<div class="col-12 page-heading">
+				<h6>Free Shipping</h6>
+				<h2>New Arrivals</h2>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-9.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-9.jpg">
+						</a>
+						<span class="product-discount-label">20%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#"> Pillar of luck</a></h3>
+						<div class="price"><span>$46.99</span> $34.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-10.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-10.jpg">
+						</a>
+						<span class="product-discount-label">20%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Ceramic Planter</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-11.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-11.jpg">
+						</a>
+						<span class="product-discount-label">20%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Jade Plant Mini</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-12.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-12.jpg">
+						</a>
+						<span class="product-discount-label">20%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Blushing Sun</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container mt-5">
+		<div class="row">
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-13.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-13.jpg">
+						</a>
+						<span class="product-discount-label">33%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#"> Pillar of luck</a></h3>
+						<div class="price"><span>$46.99</span> $34.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-14.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-14.jpg">
+						</a>
+						<span class="product-discount-label">33%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Ceramic Planter</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-15.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-15.jpg">
+						</a>
+						<span class="product-discount-label">33%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Jade Plant Mini</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6">
+				<div class="product-grid">
+					<div class="product-image">
+						<a href="#" class="image">
+							<img class="pic-1 img-fluid" src="images/home1-pro-16.jpg">
+							<img class="pic-2 img-fluid" src="images/home1-pro-16.jpg">
+						</a>
+						<span class="product-discount-label">33%</span>
+						<a class="product-like-icon" href="#"><i class="fa fa-eye"></i></a>
+						<ul class="product-links">
+							<li><a href="#"><i class="fa fa-shopping-bag"></i></a></li>
+							<li><a href="#"><i class="fa fa-heart"></i></a></li>
+							<li><a href="#"><i class="fa fa-search"></i></a></li>
+						</ul>
+					</div>
+					<div class="product-content">
+						<span class="category"><a href="">Indoor Plants</a></span>
+						<h3 class="title"><a href="#">Blushing Sun</a></h3>
+						<div class="price">$39.99</div>
+					</div>
+				</div>
+			</div>
+			<div class="best-seller-view-btn my-5">
+				<a class="btn btn-md" href="#">VIEW ALL</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- New Arrivals Product grid end -->
+
+
+
+<!-- Testimonial start -->
+<section class="demo">
+		<div class="container">
+			<div class="row">
+			<div class="col-12 page-heading">
+				<h6>Love Story</h6>
+				<h2>Testimonial</h2>
+			</div>
+		</div>
+			<div class="row">
+				<div class="col-md-12">
+					<div id="testimonial-slider" class="owl-carousel">
+						<div class="testimonial">
+							<span class="icon fa fa-quote-left"></span>
+							<p class="description">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam justo neque, aliquet sit amet elementum vel, vehicula eget eros. Vivamus arcu metus, mattis sed sagittis at, sagittis quis neque. Praesent.
+							</p>
+							<div class="testimonial-content">
+								<div class="pic"><img class="img-fluid" src="images/img-1.jpg" alt=""></div>
+								<h3 class="title">williamson</h3>
+								<span class="post">Web Developer</span>
+							</div>
+						</div>
+						<div class="testimonial">
+							<span class="icon fa fa-quote-left"></span>
+							<p class="description">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam justo neque, aliquet sit amet elementum vel, vehicula eget eros. Vivamus arcu metus, mattis sed sagittis at, sagittis quis neque. Praesent.
+							</p>
+							<div class="testimonial-content">
+								<div class="pic"><img class="img-fluid" src="images/img-2.jpg" alt=""></div>
+								<h3 class="title">Kristina</h3>
+								<span class="post">Web Designer</span>
+							</div>
+						</div>
+						<div class="testimonial">
+							<span class="icon fa fa-quote-left"></span>
+							<p class="description">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam justo neque, aliquet sit amet elementum vel, vehicula eget eros. Vivamus arcu metus, mattis sed sagittis at, sagittis quis neque. Praesent.
+							</p>
+							<div class="testimonial-content">
+								<div class="pic"><img class="img-fluid" src="images/img-3.jpg" alt=""></div>
+								<h3 class="title">Steve Thomas</h3>
+								<span class="post">Web Developer</span>
+							</div>
+						</div>
+						<div class="testimonial">
+							<span class="icon fa fa-quote-left"></span>
+							<p class="description">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam justo neque, aliquet sit amet elementum vel, vehicula eget eros. Vivamus arcu metus, mattis sed sagittis at, sagittis quis neque. Praesent.
+							</p>
+							<div class="testimonial-content">
+								<div class="pic"><img class="img-fluid" src="images/img-3.jpg" alt=""></div>
+								<h3 class="title">Steve Thomas</h3>
+								<span class="post">Web Developer</span>
+							</div>
+						</div>
+						<div class="testimonial">
+							<span class="icon fa fa-quote-left"></span>
+							<p class="description">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam justo neque, aliquet sit amet elementum vel, vehicula eget eros. Vivamus arcu metus, mattis sed sagittis at, sagittis quis neque. Praesent.
+							</p>
+							<div class="testimonial-content">
+								<div class="pic"><img class="img-fluid" src="images/img-3.jpg" alt=""></div>
+								<h3 class="title">Steve Thomas</h3>
+								<span class="post">Web Developer</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+</section>
+<!-- Testimonial end -->
+<!-- News letter start -->
+<section class="my-5">
+	<div class="container">
+		<div class="col-12 footer-form-heading">
+			<h6>NEWLETTER</h6>
+			<h2>Enter your <b><span style="color:#149253;">email address</span></b> <br>for our mailing list to keep your self update</h2>
+			<div class="row">
+				<div class="col-7 mx-auto mt-3">
+					<form class="" action="">
+						<div class="input-group mb-3">
+							<input type="text" class="form-control" placeholder="Your Email">
+							<div class="input-group-append">
+							  <span class="input-group-text ">Send Message</span>
+							</div>
+						</div>
+					 </form>
+				</div>			
+			</div>			
+		</div>
+	</div>
+</section>
+<!-- News letter end -->
+<!-- Tagline slider start -->
+<section class="padding">
+	<div class=" rotate-text">
+		<marquee behavior="alternate" direction="left" scrollamount="12"><ul >
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+			<li> <i class="fa fa-heart"></i> plants grow people</li>
+		</ul></marquee>
+	</div>
+</section>
+<!-- Tagline slider end -->
+
+<!-- Featured Product Slider end-->
+<section>
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-12 page-heading">
+				<h6>Free Shipping</h6>
+				<h2>Top Product</h2>
+			</div>
+		</div>
+		<div class="">
+			<div class="">
+				<div class="owl-carousel featured-slider">
+					<div><img class="img-fluid" src="images/home1-pro-16.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-17.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-15.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-14.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-11.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-10.jpg" alt=""></div>
+					<div><img class="img-fluid" src="images/home1-pro-13.jpg" alt=""></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Featured Product Slider end-->
+
+<!-- offer blog start -->
+<section class="offer-blog-padding">
+	<div class="container-fluid">
+		<div class="row ">
+			<div class="col-lg-12">
+				<div class="offers-blog">
+					<div class="offers-blog-sub-sec">
+						<div>
+							<img class="img-fluid" src="images/8-trolley.jpg" height="50px" width="60px">
+						</div>
+						<div>
+							<h2>Free shipping</h2>
+							<p>On all orders over $49.00</p>
+						</div>
+					</div>
+				
+				
+					<div class="offers-blog-sub-sec">
+						<div>
+							<img class="img-fluid" src="images/9-money.jpg" height="50px" width="50px">
+						</div>
+						<div>
+							<h2>15 days returns</h2>
+							<p>Moneyback guarantee</p>
+						</div>
+					</div>
+				
+					<div class="offers-blog-sub-sec">
+						<div>
+							<img class="img-fluid" src="images/10-credit-card.jpg" height="50px" width="60px">
+						</div>
+						<div>
+							<h2>Secure checkout</h2>
+							<p>Protected by Paypal</p>
+						</div>
+					</div>
+				
+					<div class="offers-blog-sub-sec">
+						<div>
+							<img class="img-fluid" src="images/11-gift-card.jpg" height="50px" width="60px">
+						</div>
+						<div>
+							<h2>Offer & gift here</h2>
+							<p>On all orders over</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- offer blog end -->
+
+<!-- Footer start -->
+<footer class="footer-bg-img">
+	<div class="container">
+		<div class="row border-bottom-footer">
+			<div class="col-md-3">
+				<ul class="footer-heading">
+				<h4>MY ACCOUNT</h4>
+					<li><a href="#">My account</a></li>
+					<li><a href="#">Checkout</a></li>
+					<li><a href="#">Contact Us</a></li>
+					<li><a href="#">Shopping Cart</a></li>
+					<li><a href="#">Wishlist</a></li>
+				</ul>
+			</div>
+			<div class="col-md-3">
+				<ul class="footer-heading">
+				<h4>QUICK LINKS</h4>
+					<li><a href="#">Store Location</a></li>
+					<li><a href="#">Orders Tracking</a></li>
+					<li><a href="#">My account</a></li>
+					<li><a href="#">Privacy Policy</a></li>
+					<li><a href="#">FAQs</a></li>
+				</ul>
+			</div>
+			<div class="col-md-3">
+				<ul class="footer-heading">
+				<h4>INFORMATION</h4>
+					<li><a href="#">Privacy Page</a></li>
+					<li><a href="#">About Us</a></li>
+					<li><a href="#">Careers</a></li>
+					<li><a href="#">Delivery Inforamtion</a></li>
+					<li><a href="#">Terms of Condition</a></li>
+				</ul>
+			</div>
+			<div class="col-md-3">
+				<ul class="footer-heading">
+				<h4>ABOUT OUR SHOP</h4>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+					<li><a href="#"><i class="fa fa-map-marker"></i> loren ipsum address</a></li>
+					<li><a href="#"><i class="fa fa-phone"></i></a> +0123-456789</li>
+					<li><a href="#"><i class="fa fa-envelope-o"></i></a> example@example.com</li>
+				</ul>
+			</div>
+			
+		</div>
+		
+		<div class="row footer-end-line">
+			<div class="col-4 text-light">
+				© 2024 Plantopia
+			</div>
+			<div class="col-4 text-center">
+				<img src="images/footer-logo.png" height="38px" width="153px">
+			</div>
+			<div class="col-4">
+				<div class="footer-icon">
+					<div>
+						<a><i class="fa fa-facebook blurb-ripple-out"></i></a>
+						<a><i class="fa fa-twitter blurb-ripple-out"></i></a>
+						<a><i class="fa fa-instagram blurb-ripple-out"></i></a>
+						<a><i class="fa fa-linkedin-square blurb-ripple-out"></i></a>
+						<a><i class="fa fa-youtube-play blurb-ripple-out"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- Footer end -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script type="text/javascript" src="js/main.js"></script>
+		
+		
+</body>
+</html>

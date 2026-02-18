@@ -1,0 +1,29 @@
+@media only screen and (max-width: 360px ){
+	  .media-style-margin{
+		  margin-top:!important;
+	  }
+	  
+	  .caption-text h1{
+		font-family:"Playfair Display", serif !important;
+		font-size:!important;
+	}
+	}
+	
+	@media only screen and (max-width: 768px ){
+	  .media-style-margin{
+		  margin-top:88px!important;
+	  }
+	  
+	  .caption-text h1{
+		font-family:"Playfair Display", serif !important;
+		font-size: !important;
+	}
+	}
+	
+	/* testimonial media  */
+	@media only screen and (max-width: 650px) and (min-width: 400px){
+		.testimonial:before{ border-right: 325px solid transparent; }
+		.testimonial:after{ border-left: 325px solid transparent; }
+	}
+	/* testimonial media  */
+	
